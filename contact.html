@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact | IndiaShield</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV BAR -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <!-- <img src="logo.png" alt="IndiaShield Logo"> -->
+      <span class="nav-brand">🛡️ IndiaShield</span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html">Scan</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- CONTACT -->
+  <section class="contact-wrapper">
+
+    <div class="contact-card">
+
+      <h1>Contact Us</h1>
+      <p class="contact-intro">
+        Reach out to us for questions, feedback, or collaboration.
+      </p>
+
+      <!-- INFO GRID -->
+      <div class="contact-info">
+
+        <div class="contact-item">
+          <span class="icon">📧</span>
+          <div>
+            <strong>Email</strong>
+            <p>cyberxdefenders@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="icon">🌐</span>
+          <div>
+            <strong>Website</strong>
+            <p>https://usr-kshitij.github.io/INDIASHIELD</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="icon">📍</span>
+          <div>
+            <strong>Location</strong>
+            <p>India</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- DIVIDER -->
+      <div class="divider"></div>
+
+      <!-- FORM -->
+      <form
+  class="contact-form"
+  action="https://formspree.io/f/xgozbjgz"
+  method="POST"
+>
+  <h2>Send a Message</h2>
+
+  <input type="text" name="name" placeholder="Your Name" required />
+  <input type="email" name="email" placeholder="Your Email" required />
+
+  <textarea
+    name="message"
+    placeholder="Your Message"
+    rows="4"
+    required
+  ></textarea>
+
+  <input type="hidden" name="_redirect" value="index.html" />
+
+  <button type="submit">Send Message</button>
+</form>
+
+
+    </div>
+
+  </section>
+
+</body>
+</html>
