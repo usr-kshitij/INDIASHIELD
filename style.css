@@ -1,0 +1,193 @@
+/* ================= RESET ================= */
+* {
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* ================= BACKGROUND ================= */
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(2, 6, 23, 0.78), rgba(2, 6, 23, 0.78)),
+    url("logo.png") center / cover no-repeat fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ================= APP WRAPPER ================= */
+.app {
+  width: 100%;
+  max-width: 460px;
+  padding: 18px;
+}
+
+/* ================= HEADER ================= */
+.header {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #e5e7eb;
+}
+
+.brand {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand img {
+  height: 36px;
+}
+
+.brand-text {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #38bdf8;
+  text-shadow:
+    0 0 10px rgba(56,189,248,0.7),
+    0 0 25px rgba(56,189,248,0.35);
+}
+
+.tagline {
+  margin-top: 6px;
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+/* ================= CARD ================= */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
+}
+
+/* ================= FORM ================= */
+label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #020617;
+}
+
+textarea {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  min-height: 100px;
+  resize: none;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5f5;
+  font-size: 0.9rem;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+}
+
+/* ================= BUTTON ================= */
+button {
+  width: 100%;
+  margin-top: 14px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #0284c7, #38bdf8);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.05);
+}
+
+/* ================= LOADER ================= */
+.loader {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #0284c7;
+  font-weight: 600;
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+  border: 4px solid #e0f2fe;
+  border-top: 4px solid #0284c7;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ================= RESULT ================= */
+.result {
+  margin-top: 18px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border-left: 5px solid #ef4444;
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#status {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+#score {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #020617;
+}
+
+#reasons {
+  margin-top: 10px;
+  padding-left: 18px;
+  font-size: 0.85rem;
+  color: #020617;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  text-align: center;
+  margin-top: 14px;
+  font-size: 0.7rem;
+  color: #94a3b8;
+}
+
+/* ================= UTIL ================= */
+.hidden {
+  display: none;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  .brand-text {
+    font-size: 1.8rem;
+  }
+  .card {
+    padding: 18px;
+  }
+}

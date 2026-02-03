@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IndiaShield</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <!-- If you have logo image -->
+         <img src="logo.png" alt="IndiaShield Logo">
+
+        <!-- <img src="logo.png" alt="IndiaShield Logo"> -->
+        <span class="brand-text"> IndiaShield</span>
+      </div>
+      <p class="tagline">AI-powered scam & phishing detection</p>
+    </header>
+
+    <!-- Card -->
+    <main class="card">
+      <label>Paste Message / URL / UPI ID</label>
+
+      <textarea
+        id="inputBox"
+        placeholder="Example: Income tax refund pending. Submit details immediately."
+      ></textarea>
+
+      <button onclick="scan()">Scan Now</button>
+
+      <!-- Loader -->
+      <div id="loader" class="loader hidden">
+        <div class="spinner"></div>
+        <span>Analyzing for threats…</span>
+      </div>
+
+      <!-- Result -->
+      <section id="result" class="result hidden">
+        <div class="result-header">
+          <h2 id="status">HIGH RISK</h2>
+          <span id="score">Risk Score: 80/100</span>
+        </div>
+
+        <ul id="reasons"></ul>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      Built for Hackathon · CyberX Defender’s · India
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
